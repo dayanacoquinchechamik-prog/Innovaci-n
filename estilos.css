@@ -1,0 +1,176 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f9ff;
+  color: #333;
+}
+
+/* MENÚ */
+nav {
+  background: #4caf50;
+  padding: 10px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin: 0 15px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* CONTENIDO */
+h1, h2, h3, h4 {
+  color: #2e7d32;
+  text-align: center;
+}
+
+p, li {
+  font-size: 18px;
+}
+
+section, body > h1, body > h2, body > p, body > ul, body > ol {
+  padding: 20px;
+}
+
+/* LISTAS */
+ul, ol {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* CAJAS */
+input[type="text"], input[type="number"] {
+  padding: 10px;
+  width: 300px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  background: #ff9800;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #fb8c00;
+}
+
+/* IA */
+.ia-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.personaje {
+  width: 200px;
+  animation: saltar 2s infinite;
+}
+
+@keyframes saltar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.burbuja, #respuesta {
+  background: #e1f5fe;
+  padding: 15px;
+  border-radius: 15px;
+  width: 60%;
+  margin: auto;
+  margin-top: 10px;
+  font-size: 18px;
+  border: 2px solid #81d4fa;
+  min-height: 60px;
+  white-space: pre-line;
+}
+
+/* FORMULARIOS */
+label {
+  display: block;
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+/* ===== NUEVO PARA EJERCICIOS ===== */
+
+.bloque {
+  background: #ffffff;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 800px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.ejercicio {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.ejercicio img {
+  width: 150px;
+  max-width: 100%;
+  margin: 10px auto;
+  display: block;
+}
+
+.ejercicio p {
+  margin: 8px 0;
+}
+
+/* ===== TEMAS CON ANCLAS ===== */
+.tema {
+  background: #ffffff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 800px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.tema h3 {
+  margin-top: 0;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input[type="text"], input[type="number"] {
+    width: 90%;
+  }
+
+  .burbuja, #respuesta {
+    width: 90%;
+  }
+
+  .bloque, .tema {
+    margin: 10px;
+  }
+}
